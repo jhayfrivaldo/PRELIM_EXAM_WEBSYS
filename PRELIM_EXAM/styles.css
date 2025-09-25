@@ -1,0 +1,17 @@
+ p {
+    background-color: palegoldenrod;
+
+}
+
+body {
+    margin: 5%;
+    padding: 5%;
+    background-image: url(backgroundimg.png);
+}
+
+nav {
+    background-color: white;
+    border: 1px;
+    padding: 10px;
+    text-align: center;
+}
